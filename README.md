@@ -1,5 +1,7 @@
 # Sarcasm-Detection-using-HNN
 
+**Quick Links:** [Dataset Hub & Schema](https://rishabhmisra.github.io/datasets/sarcasm-headlines-dataset/?utm_source=github&utm_medium=sarcasm_nn_readme) · [AI Open Paper](https://doi.org/10.1016/j.aiopen.2023.01.001) · [AI Systems at Scale Newsletter (+ Free 3-Page Reference Pack PDF)](https://aisystemsatscale.substack.com/?utm_source=github&utm_medium=sarcasm_nn_readme)
+
 This is the PyTorch implementation of work presented in 'Modelling Context with User Embeddings
 for Sarcasm Detection in Social Media' (https://arxiv.org/pdf/1607.00976.pdf). The neural network takes a tweet (content) and corresponding user embedding (context) as input, and classifies the tweets as sarcastic/non-sarcastic. We further provide an implementation of our improved framework proposed in Sarcasm Detection using Hybrid Neural Network. (https://arxiv.org/abs/1908.07414).
 
@@ -69,4 +71,13 @@ title = {Sculpting Data for ML: The first act of Machine Learning},
 isbn = {978-0-578-83125-1}
 }
 ```
+
+---
+
+## Author & Production AI Systems Dispatches
+
+Authored by **[Rishabh Misra](https://rishabhmisra.github.io/?utm_source=github&utm_medium=sarcasm_nn_readme)** (Principal ML Architect at Atlassian · ex-Twitter, Attentive, Amazon · [LinkedIn](https://www.linkedin.com/in/rishabhmisra33/) · [X](https://x.com/rishabh_misra_)).
+
+* **AI Systems at Scale (Free Biweekly Newsletter + 3-Page Reference Pack PDF):** Subscribe at [aisystemsatscale.substack.com](https://aisystemsatscale.substack.com/?utm_source=github&utm_medium=sarcasm_nn_readme) for first-principles breakdowns on AI modeling, foundation models, generative recommenders, evaluation rigor, and production LLM inference.
+* **Enterprise Advisory, Team Intensives & AI GTM:** [rishabhmisra.github.io/collaborate/](https://rishabhmisra.github.io/collaborate/?ref=github-sarcasm-nn)
 
