@@ -78,6 +78,6 @@ isbn = {978-0-578-83125-1}
 
 Authored by **[Rishabh Misra](https://rishabhmisra.github.io/?utm_source=github&utm_medium=sarcasm_nn_readme)** (Principal ML Architect at Atlassian · ex-Twitter, Attentive, Amazon · [LinkedIn](https://www.linkedin.com/in/rishabhmisra33/) · [X](https://x.com/rishabh_misra_)).
 
-* **AI Systems at Scale (Free Biweekly Newsletter + 3-Page Reference Pack PDF):** Subscribe at [aisystemsatscale.substack.com](https://aisystemsatscale.substack.com/?utm_source=github&utm_medium=sarcasm_nn_readme) for first-principles breakdowns on AI modeling, foundation models, generative recommenders, evaluation rigor, and production LLM inference.
+* **AI Systems at Scale (Free Newsletter + 3-Page Reference Pack PDF):** Subscribe at [aisystemsatscale.substack.com](https://aisystemsatscale.substack.com/?utm_source=github&utm_medium=sarcasm_nn_readme) for first-principles breakdowns on AI modeling, foundation models, generative recommenders, evaluation rigor, and production LLM inference.
 * **Enterprise Advisory, Team Intensives & AI GTM:** [rishabhmisra.github.io/collaborate/](https://rishabhmisra.github.io/collaborate/?ref=github-sarcasm-nn)
 
